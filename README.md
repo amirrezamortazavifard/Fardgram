@@ -28,7 +28,7 @@
 
   <br />
 
-  [![Fardgram Desktop Interface](docs/screenshots/01-main-chat.png)](https://github.com/amirrezamortazavifard/Fardgram)
+  <img src="assets/banner.jpg" alt="Fardgram Official Banner" width="100%" />
 
 </div>
 
